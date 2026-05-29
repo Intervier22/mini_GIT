@@ -9,3 +9,5 @@ REFS_DIR = "refs"
 
 # Stores current branch information
 HEAD_FILE = "HEAD"
+
+INDEX_FILE = "index"
